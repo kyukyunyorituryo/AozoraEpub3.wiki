@@ -1,11 +1,15 @@
 Welcome to the AozoraEpub3 wiki!
-このサイトはAozoraEpub3をフォークして自分用に改変するためのwikiである。
+
+
+AozoraEpub3をフォークして自分用に改変するためのwikiである。
+
 
 # ビルド
 
 * AozoraEpub3はJAVAで作られています。JAVAはJVMで動かすためにJDKでJARに変換しています。
-* ビルドはant.xmlにかかれています。
-### Pleiades All in One Eclipseを例にとって説明する。
+* ビルドはant.xmlで実行しています。
+
+### ビルド方法はPleiades All in One Eclipseを例にとって説明する。
 * githubでクローンしたフォルダーを
 * eclipseからワークスペースに追加する。
 AozoraEpub3が開くとant.xmlを選択し右クリックで[実行][Antビルド]を選ぶとビルドが実行される。そうするとWindowsの場合はC:\Users\user\Desktop\AozoraEpub3-1.1.0b50Qにビルドフォルダーが作成される。
