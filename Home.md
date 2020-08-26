@@ -3,6 +3,9 @@ Welcome to the AozoraEpub3 wiki!
 # AozoraEpub3のQ&A
 文字コードはMS932とutf-8（BOM無し）です。JAVAが基本的にそれしか認識しません。
 
+# 青空文庫形式作成用ツール
+https://github.com/kyukyunyorituryo/aozora_tools
+
 # kindlegenをダウンロード 
 まず、Kindle Previewer 3をインストールします。
 
