@@ -3,6 +3,15 @@ Welcome to the AozoraEpub3 wiki!
 # AozoraEpub3のQ&A
 文字コードはMS932とutf-8（BOM無し）です。JAVAが基本的にそれしか認識しません。
 
+# kindlegenをダウンロード 
+まず、Kindle Previewer 3をインストールします。
+
+
+Kindle Previewer 3
+
+https://kdp.amazon.co.jp/ja_JP/help/topic/G202131170
+
+ OSにあったKindle Previewerをインストールしてください。kindlegenの単体での配布が終了しました。Windowsの場合はKindle Previewer 3をインストールし、Kindle Previewer 3フォルダー内に「C:\Users\user\AppData\Local\Amazon\Kindle Previewer 3\lib\fc\bin」Ｋｉｎｄｌｅｇｅｎがあります。userはご自分のユーザー名に置き換えてください。
 ## 予約文字
 は外字に置き換えてください。予約文字はルビなどの注記に使用している記号です。これらの記号を文章内で使用すると。注記として認識されることがあります。そのために変わりに外字の書き方で置き換えています。
 青空文庫内での説明
