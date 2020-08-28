@@ -3,6 +3,16 @@ Welcome to the AozoraEpub3 wiki!
 # AozoraEpub3のQ&A
 文字コードはMS932とutf-8（BOM無し）です。JAVAが基本的にそれしか認識しません。
 
+# GooglePlayブックスでルビがつくと文字が大きくなって、ルビが他の文字と重なる。
+スタイル→行の高さ1.8を設定する。
+
+# KDPとline-heightの問題
+KDPでline-heightを削除しろと言われる。
+AozoraEpub3/template/item/style/text.vm　の中のline-height: ${lineHeight};をコメントアウトしてください。
+
+
+http://blog.livedoor.jp/denden_proj/archives/53830177.html
+
 # 青空文庫形式作成用ツール
 https://github.com/kyukyunyorituryo/aozora_tools
 
