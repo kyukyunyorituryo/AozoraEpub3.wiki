@@ -1,12 +1,13 @@
 Welcome to the AozoraEpub3 wiki!
 
+
+# AozoraEpub3のQ&A
+文字コードはMS932とutf-8（BOM無し）です。JAVAが基本的にそれしか認識しません。
+
 # Apple Silicon M1でAozoraEpub3を動かしたい。
 下記記事を参考にAzul Zulu Javaのarm64を入れてください。
 
 https://qiita.com/shibukawa/items/797b7cbb7e530842e6f7
-
-# AozoraEpub3のQ&A
-文字コードはMS932とutf-8（BOM無し）です。JAVAが基本的にそれしか認識しません。
 
 # GooglePlayブックスでルビがつくと文字が大きくなって、ルビが他の文字と重なる。
 スタイル→行の高さ1.8を設定する。
