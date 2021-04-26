@@ -1,8 +1,21 @@
 Welcome to the AozoraEpub3 wiki!
 
 
+
 # AozoraEpub3のQ&A
+
+# 文字コード
 文字コードはMS932とutf-8（BOM無し）です。JAVAが基本的にそれしか認識しません。
+
+# 外字画像を使う
+AozoraEpub3では画像注記の頭に、※をつけるだけで外字画像として認識する。
+
+例
+
+※［＃画像（あに濁点.png、横218×縦218）入る］
+
+外字画像の形式は電書協EPUBを参考にして、透過pngで横218×縦218にしている。
+
 
 # Apple Silicon M1でAozoraEpub3を動かしたい。
 下記記事を参考にAzul Zulu Javaのarm64を入れてください。
