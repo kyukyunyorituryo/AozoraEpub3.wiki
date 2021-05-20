@@ -98,12 +98,19 @@ AozoraEpub3が開くとant.xmlを選択し右クリックで[実行][Antビル�
 文字色→［＃暗灰色］●［＃暗灰色終わり］（color-dimgray　[#696969]）
 
 文字色→［＃灰色］●［＃灰色終わり］（color-gray　[#808080]）
+
 文字色→［＃鼠色］●［＃鼠色終わり］（color-darkgray　[#a9a9a9]）
+
 文字色→［＃銀色］●［＃銀色終わり］（color-silver　[#c0c0c0]）
+
 文字色→［＃白鼠色］●［＃白鼠色終わり］（color-gainsboro　[#dcdcdc]）
+
 文字色→［＃白色］●［＃白色終わり］（color-white　[#ffffff]）
+
 文字色→［＃黒地白色］●［＃黒地白色終わり］（inverse　※黒地に白文字）
+
 文字色→［＃透明色］●［＃透明色終わり］（color-transparent　[transparent]　※透明）
+
 文字色→［＃灰地透明色］●［＃灰地透明色終わり］（color-transparent ＆ 背景 gray）
 
 #002-b　文字列に指定　◎基本色
