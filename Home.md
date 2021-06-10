@@ -88,6 +88,14 @@ AozoraEpub3が開くとant.xmlを選択し右クリックで[実行][Antビル�
 フォルダーを変更したい場合は、ant.xml内の下の内容を書き換えてください。
 > <property name="dir.jarfile" value="C:/Users/user/Desktop/AozoraEpub3-1.1.0b50Q/"/>
 
+# 青空文庫注記
+青空文庫注記を基本として利用し、AozoraEpub3独自の拡張表現もあります。
+青空文庫注記については以下のリンクから。
+https://www.aozora.gr.jp/aozora-manual/index-input.html#markup
+
+## ルビ
+｜漢字《かんじ》
+
 
 ## 文字に色をつける
 電書協のスタイルシートに文字の色変更の機能がある。青空文庫の注記にはないが、使えたら面白そうだったのでつけた。注記で囲んだところを色を付ける、一行の場合はspan複数行はdivにそれぞれクラスで色を指定する。
