@@ -1,4 +1,14 @@
-Welcome to the AozoraEpub3 wiki!
+# AozoraEpub3の説明
+
+青空文庫をEPUBやMOBIファイルなどに変換して、kobo、kindle,などのEPUBリーダーなどで読むことができるソフトウェアです。作成したEPUBは電子書籍販売サイトで販売できるので、電子出版ツールとしても使うことができます。WEB小説から青空文庫に変換してEPUB出力する機能もあるので、WEB小説を電子書籍端末で読める形式に変換することが可能になります。小説家になろうで連載されている本はAozoraEpub３を使えばキンドルで読むことができるようになります。「小説家になろう/小説を読もう！」(＋関連サイト)以外にも、「NEWVEL-LIBRARY」「FC2小説」「HAMELN」「Arcadia」「novelist.jp」「dNoVeLs」「暁」「カクヨム」「ノベルアップ＋」から取得が可能です。EPUBという形式はキンドルだけではなく、koboやソニーリーダー、iPhoneでも読むことが可能になっています。mobiに変換すると、キンドル端末でも読むことが可能になる。
+
+## インストール
+Javaが入っていない人はJavaをインストールする必要がある。また古いJAVAの場合は動作がおかしくなるので更新しないと使えない。
+JAVA８がインストール済みの場合は、下記サイトから更新してください。
+https://www.java.com/ja/download/manual.jsp
+AozoraEpub3のインストール
+AozoraEpub3はZIPファイルを展開しJARファイルを実行することで使えるようになる。またWindows版のexeファイルも用意している。AozoraEpub3-1.1.1bXQ.x64_windows.zipというようなx64_windowsとついているものがWindows版で、AozoraEpub3.exeを実行することで起動する。
+https://github.com/kyukyunyorituryo/AozoraEpub3/releases
 
 
 
