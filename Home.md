@@ -28,7 +28,24 @@ JAVA８がインストール済みの場合は、下記サイトから更新し�
 AozoraEpub3はZIPファイルを展開しJARファイルを実行することで使えるようになる。またWindows版のexeファイルも用意している。AozoraEpub3-1.1.1bXQ.x64_windows.zipというようなx64_windowsとついているものがWindows版で、AozoraEpub3.exeを実行することで起動する。
 https://github.com/kyukyunyorituryo/AozoraEpub3/releases
 
+## kindlegenのインストール
+kindlegenはepubをkindleで読める形式に変換するツールです。単体でのkindlegenの配布がなくなりました。Kindle Previewer 3内のkindlegenを取り出してください。
 
+## Kindle Previewer 3をインストールする
+
+Kindle Previewer 3
+
+https://kdp.amazon.co.jp/ja_JP/help/topic/G202131170
+
+OSにあったKindle Previewerをインストールしてください。kindlegenの単体での配布が終了しました。Windowsの場合はKindle Previewer 3をインストールし、Kindle Previewer 3フォルダー内に「C:\Users\user\AppData\Local\Amazon\Kindle Previewer 3\lib\fc\bin」kindlegenがあります。userはご自分のユーザー名に置き換えてください。
+
+## AozoraEpub3の使い方
+
+起動した画面
+
+![0001](https://user-images.githubusercontent.com/18051339/133931512-a1561757-f583-4a7b-9615-78f2899e46b7.png)
+
+次になろうのサイトからAozoraEpub3に一括ダウンロードするそのやり方はchromeでは、下線の部分を[ファイルまたはURL文字列をここにドラッグ＆ドロップ／ペーストで変換します]の部分にドラッグアンドドロップすることで、一括してダウンロードされます。保存場所は任意に指定できる。
 
 # AozoraEpub3のQ&A
 
