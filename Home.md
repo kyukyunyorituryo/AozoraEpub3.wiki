@@ -20,6 +20,12 @@
 から取得が可能です。EPUBという形式はキンドルだけではなく、koboやソニーリーダー、iPhoneでも読むことが可能になっています。mobiに変換すると、キンドル端末でも読むことが可能になる。
 
 ## インストール
+動画でのインストール方法の説明
+
+[![AozoraEpub3のインストール](http://img.youtube.com/vi/SHeUvLXaycc/0.jpg)](https://www.youtube.com/watch?v=SHeUvLXaycc)
+
+https://www.youtube.com/watch?v=SHeUvLXaycc
+
 Javaが入っていない人はJavaをインストールする必要がある。また古いJAVAの場合は動作がおかしくなるので更新しないと使えない。
 JAVA８がインストール済みの場合は、下記サイトから更新してください。
 + https://www.java.com/ja/download/manual.jsp
