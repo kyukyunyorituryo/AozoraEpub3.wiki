@@ -71,11 +71,20 @@ https://www.aozora.gr.jp/cards/000148/card789.html
 次になろうのサイトからAozoraEpub3に一括ダウンロードするそのやり方。個別の小説のアドレスから、chromeでは鍵マークの部分のアイコンを[ファイルまたはURL文字列をここにドラッグ＆ドロップ／ペーストで変換します]の部分にドラッグアンドドロップすることで、一括してダウンロードされます。保存場所は任意に指定できる。
 
 ### 自作のテキストからEPUBを作成する
+
+[![青空文庫形式のテキストからEPUBを作る](http://img.youtube.com/vi/HnCzjol347Y/0.jpg)](https://www.youtube.com/watch?v=HnCzjol347Y)
+
+
 　青空文庫形式で、テキストを制作するとEPUBファイルに変換できます。
+
 　青空文庫形式の書き方は下記リンクを参考にしてください。
+
 　https://www.aozora.gr.jp/aozora-manual/index-input.html
+
 青空文庫形式の入力補助ツールなど
+
 https://99nyorituryo.hatenablog.com/entry/2013/10/09/220711
+
 # AozoraEpub3のQ&A
 
 # 小説家になろうでへ取得時に「SERIES/TITLE : タイトルがありません」とメッセージが表示される
