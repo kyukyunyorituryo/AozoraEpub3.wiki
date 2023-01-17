@@ -2,6 +2,8 @@
 
 [![ウェブ小説のEPUB変換](http://img.youtube.com/vi/qxcDw5nWd10/0.jpg)](https://www.youtube.com/watch?v=qxcDw5nWd10)
 
+https://www.youtube.com/watch?v=qxcDw5nWd10
+
 青空文庫をEPUBやMOBIファイルなどに変換して、kobo、kindle,などのEPUBリーダーなどで読むことができるソフトウェアです。作成したEPUBは電子書籍販売サイトで販売できるので、電子出版ツールとしても使うことができます。WEB小説から青空文庫に変換してEPUB出力する機能もあるので、WEB小説を電子書籍端末で読める形式に変換することが可能になります。小説家になろうで連載されている本はAozoraEpub３を使えばキンドルで読むことができるようになります。
 + 「小説家になろう/小説を読もう！」https://syosetu.com/
 
