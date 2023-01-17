@@ -96,7 +96,7 @@ httpのときに取得したインターネットショートカットのまま�
 
 
 # Apple Silicon M1でAozoraEpub3を動かしたい。
-下記記事を参考にAzul Zulu Javaのarm64を入れてください。
+下記記事を参考にAzul Zulu Javaのarm64を入れてください。またはJAVA17以降では標準で対応しているようです。
 
 https://qiita.com/shibukawa/items/797b7cbb7e530842e6f7
 
