@@ -113,7 +113,7 @@ AozoraEpub3/template/item/style/text.vm　の中のline-height: ${lineHeight};�
 http://blog.livedoor.jp/denden_proj/archives/53830177.html
 
 # 青空文庫形式作成用ツール
-https://github.com/kyukyunyorituryo/aozora_tools
+https://github.com/kyukyunyorituryo/aozoratool
 
 # kindlegenをダウンロード 
 まず、Kindle Previewer 3をインストールします。
