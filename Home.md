@@ -259,3 +259,6 @@ AozoraEpub3では画像注記の頭に、※をつけるだけで外字画像と
 背景色→［＃赤紫背景］●［＃赤紫背景終わり］（bg-magenta）
 
 背景色→［＃橙背景］●［＃橙背景終わり］（bg-orangered）
+
+## 脚注をつける
+[脚注を利用したEPUBの作成](https://99nyorituryo.hatenablog.com/entry/2023/04/19/230201)
