@@ -33,11 +33,11 @@ https://www.youtube.com/watch?v=SHeUvLXaycc
 Javaが入っていない人はJavaをインストールする必要がある。また古いJAVAの場合は動作がおかしくなるので更新しないと使えない。
 JAVA11以降がインストール済みの場合は、下記サイトから更新してください。
 
-* 開発に使っているJAVAはadoptium、x64、Version：11です。
+* 開発に使っているJAVAはadoptium、x64、Version：17です。
 
 https://adoptium.net/temurin/releases/
 
-Windowsの場合はOperating System：Windows、Architecture：x64、Package Type：JRE、Version：11を選んでインストールしてください。
+Windowsの場合はOperating System：Windows、Architecture：x64、Package Type：JRE、Version：17を選んでインストールしてください。
 
 ## AozoraEpub3のインストール
 AozoraEpub3はZIPファイルを展開しJARファイルを実行することで使えるようになる。またWindows版のexeファイルも用意している。AozoraEpub3-1.1.1bXQ.x64_windows.zipというようなx64_windowsとついているものがWindows版で、AozoraEpub3.exeを実行することで起動する。
