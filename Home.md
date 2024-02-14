@@ -87,6 +87,10 @@ https://www.aozora.gr.jp/cards/000148/card789.html
 
 https://99nyorituryo.hatenablog.com/entry/2013/10/09/220711
 
+青空文庫エディタ
+
+https://qiita.com/99nyorituryo/items/ff63f8542fe3af869801
+
 # AozoraEpub3のQ&A
 
 # 小説家になろうでへ取得時に「SERIES/TITLE : タイトルがありません」とメッセージが表示される
