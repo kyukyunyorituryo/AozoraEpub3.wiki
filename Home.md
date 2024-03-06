@@ -30,17 +30,16 @@ https://www.youtube.com/watch?v=qxcDw5nWd10
 
 https://www.youtube.com/watch?v=SHeUvLXaycc
 
-Javaが入っていない人はJavaをインストールする必要がある。また古いJAVAの場合は動作がおかしくなるので更新しないと使えない。
-JAVA11以降がインストール済みの場合は、下記サイトから更新してください。
+Javaが入っていない人はJavaをインストールする必要がある。また古いJAVAの場合は更新しないと使えない。下記サイトから更新してください。
 
-* 開発に使っているJAVAはadoptium、x64、Version：17です。
+* 開発に使っているJAVAはadoptium、x64、Version：21です。
 
 https://adoptium.net/temurin/releases/
 
-Windowsの場合はOperating System：Windows、Architecture：x64、Package Type：JRE、Version：17を選んでインストールしてください。
+Windowsの場合はOperating System：Windows、Architecture：x64、Package Type：JRE、Version：21を選んでインストールしてください。
 
 ## AozoraEpub3のインストール
-AozoraEpub3はZIPファイルを展開しJARファイルを実行することで使えるようになる。またWindows版のexeファイルも用意している。AozoraEpub3-1.1.1bXQ.x64_windows.zipというようなx64_windowsとついているものがWindows版で、AozoraEpub3.exeを実行することで起動する。
+AozoraEpub3はZIPファイルを展開しJARファイルを実行することで使えるようになる。
 https://github.com/kyukyunyorituryo/AozoraEpub3/releases
 
 ## kindlegenのインストール
@@ -136,15 +135,13 @@ https://kdp.amazon.co.jp/ja_JP/help/topic/G202131170
 ## ビルド
 
 * AozoraEpub3はJAVAで作られています。JAVAはJVMで動かすためにJDKでJARに変換しています。
-* ビルドはant.xmlで実行しています。
+* ビルドはbuild.gradleで実行しています。
 
 ### ビルド方法はPleiades All in One Eclipseを例にとって説明する。
 * githubでクローンしたフォルダーを
 * eclipseからワークスペースに追加する。
-AozoraEpub3が開くとant.xmlを選択し右クリックで[実行][Antビルド]を選ぶとビルドが実行される。そうするとWindowsの場合はC:\Users\user\Desktop\AozoraEpub3-1.1.0b50Qにビルドフォルダーが作成される。
+AozoraEpub3が開くとant.xmlを選択し右クリックで[実行][Antビルド]を選ぶとビルドが実行される。そうするとWindowsの場合はC:\Users\user\Desktop\AozoraEpub3-1.1.0bにビルドフォルダーが作成される。build.gradleでJARファイルを生成している。
 
-フォルダーを変更したい場合は、ant.xml内の下の内容を書き換えてください。
-> <property name="dir.jarfile" value="C:/Users/user/Desktop/AozoraEpub3-1.1.0b50Q/"/>
 
 # 青空文庫注記
 青空文庫注記を基本として利用し、AozoraEpub3独自の拡張表現もあります。
