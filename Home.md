@@ -55,7 +55,7 @@ OSにあったKindle Previewerをインストールしてください。kindlege
 
 ## AozoraEpub3の使い方
 
-起動した画面
+起動したあとの画面
 
 ![0001](https://user-images.githubusercontent.com/18051339/133931512-a1561757-f583-4a7b-9615-78f2899e46b7.png)
 ### 青空文庫をEPUBに変換
@@ -67,7 +67,8 @@ https://www.aozora.gr.jp/cards/000148/card789.html
 
  テキストファイル(ルビあり)	zip	789_ruby_5639.zip
 
-　AozoraEpub3を起動後に拡張子でEPUBを選ぶとEPUB、mobiを選ぶとキンドル用に変換します。AozoraEpub3に「ファイルまたはURL文字列をここにドラッグ＆ドロップ／ペーストで変換します」の場所にzipファイルをドラッグ・アンド・ドロップします。そうすると、変換確認画面が表示されるので、表紙を入れるなどして変換する。
+　AozoraEpub3を起動後に拡張子でEPUBを選ぶとEPUB、mobiを選ぶとキンドル用に変換します。mobiの場合はkindlegenが必要です。AozoraEpub3に「ファイルまたはURL文字列をここにドラッグ＆ドロップ／ペーストで変換します」の場所にzipファイルをドラッグ・アンド・ドロップします。そうすると、変換確認画面が表示されるので、表紙を入れるなどして変換する。
+
 ### WEB小説の変換
 次になろうのサイトからAozoraEpub3に一括ダウンロードするそのやり方。個別の小説のアドレスから、chromeでは鍵マークの部分のアイコンを[ファイルまたはURL文字列をここにドラッグ＆ドロップ／ペーストで変換します]の部分にドラッグアンドドロップすることで、一括してダウンロードされます。保存場所は任意に指定できる。
 
@@ -92,11 +93,11 @@ https://qiita.com/99nyorituryo/items/ff63f8542fe3af869801
 
 # AozoraEpub3のQ&A
 
-# 小説家になろうでへ取得時に「SERIES/TITLE : タイトルがありません」とメッセージが表示される
+# 小説家になろうで取得時に「SERIES/TITLE : タイトルがありません」とメッセージが表示される
 httpのときに取得したインターネットショートカットのままの場合に発生する。インターネットショートカットを取得しなおすか、エディタでhttpsに変換するといい。
 
 # 文字コード
-文字コードはMS932とutf-8（BOM無し）です。JAVAが基本的にそれしか認識しません。
+文字コードはMS932とutf-8（BOM無し）です。AUTOを選ぶと文字コードを自動判別します。
 
 
 
@@ -121,12 +122,6 @@ https://github.com/kyukyunyorituryo/aozoratool
 # kindlegenをダウンロード 
 まず、Kindle Previewer 3をインストールします。
 
-
-Kindle Previewer 3
-
-https://kdp.amazon.co.jp/ja_JP/help/topic/G202131170
-
- OSにあったKindle Previewerをインストールしてください。kindlegenの単体での配布が終了しました。Windowsの場合はKindle Previewer 3をインストールし、Kindle Previewer 3フォルダー内に「C:\Users\user\AppData\Local\Amazon\Kindle Previewer 3\lib\fc\bin」kindlegenがあります。userはご自分のユーザー名に置き換えてください。
 
 
 # AozoraEpub3をフォークして自分用に改変する
