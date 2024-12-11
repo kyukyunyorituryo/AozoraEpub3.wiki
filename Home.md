@@ -43,7 +43,7 @@ AozoraEpub3はZIPファイルを展開しJARファイルを実行することで
 https://github.com/kyukyunyorituryo/AozoraEpub3/releases
 
 ## kindlegenのインストール
-kindlegenはepubをkindleで読める形式に変換するツールです。単体でのkindlegenの配布がなくなりました。Kindle Previewer 3内のkindlegenを取り出してください。
+kindlegenはepubをkindleで読める形式に変換するツールです。単体でのkindlegenの配布がなくなりました。Kindle Previewer 3内のkindlegen.exeをAozoraEpub3のフォルダーにコピーしてください。
 
 ## Kindle Previewer 3をインストールする
 
