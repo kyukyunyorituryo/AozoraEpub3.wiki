@@ -259,3 +259,8 @@ AozoraEpub3では画像注記の頭に、※をつけるだけで外字画像と
 
 ## 脚注をつける
 [脚注を利用したEPUBの作成](https://99nyorituryo.hatenablog.com/entry/2023/04/19/230201)
+
+## メモリ不足への対応
+サイズの大きい画像ファイルが複数あるEPUBを生成するときにOutOfMemoryErrorが発生する。
+メモリの割当を増やす必要がある。
+https://github.com/kyukyunyorituryo/AozoraEpub3/issues/13
