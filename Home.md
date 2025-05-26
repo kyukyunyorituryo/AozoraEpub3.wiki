@@ -264,3 +264,18 @@ AozoraEpub3では画像注記の頭に、※をつけるだけで外字画像と
 サイズの大きい画像ファイルが複数あるEPUBを生成するときにOutOfMemoryErrorが発生する。
 メモリの割当を増やす必要がある。
 https://github.com/kyukyunyorituryo/AozoraEpub3/issues/13
+
+## フォントの同梱
+template/fonts 以下にあるフォントファイルはePubファイルに追加されます。
+追加したフォントを有効化するには、vertical_font_sample.cssをfont.cssにして、追加したフォント名を指定する必要がある。
+
+https://github.com/kyukyunyorituryo/AozoraEpub3/blob/91b9d758a0487b2eceae972cdf89ce1b94ffe2dd/template/item/css_custom/vertical_font_sample.css
+
+## 濁点フォントの利用
+ePUBリーダーにより「あ゙」あに濁点が表示されないもしくは、「あ」と「゛」二分割されるものがある。
+AozoraEpub3のスタイルタブの「濁点/半濁点文字」の「そのまま、重ねる、フォント」重ねるはCSSで「あ」と「゛」を同じ位置に重ねて表示する。フォントは濁点フォントに置き換える。
+https://github.com/kyukyunyorituryo/AozoraEpub3/issues/17
+
+外字フォントの作成と埋め込み方法
+
+https://github.com/kyukyunyorituryo/AozoraEpub3/tree/91b9d758a0487b2eceae972cdf89ce1b94ffe2dd/gaiji
