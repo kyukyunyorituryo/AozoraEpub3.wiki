@@ -78,11 +78,20 @@ UAの設定方法、GUI上のwebタブからUAを設定を変更
 [![青空文庫形式のテキストからEPUBを作る](http://img.youtube.com/vi/HnCzjol347Y/0.jpg)](https://www.youtube.com/watch?v=HnCzjol347Y)
 
 
-　青空文庫形式で、テキストを制作するとEPUBファイルに変換できます。
+　青空文庫形式でテキストを制作するとEPUBファイルに変換できます。
 
 　青空文庫形式の書き方は下記リンクを参考にしてください。
 
 　https://www.aozora.gr.jp/aozora-manual/index-input.html
+
+#### 青空文庫形式の基本
+* 最初の行はタイトル
+* 二行目は著者名
+* 改行を入れてから、見出しを入れる見出しは章や節となりEPUBリーダーの目次となる。
+#### 電子出版用サンプル
+　表題や著者名、挿絵、ふりがな、奥付などを短めのファイルとしてまとめている。入れ替えるだけでも書籍の体裁を作りやすい。
+
+https://github.com/kyukyunyorituryo/vertical_pub
 
 青空文庫形式の入力補助ツールなど
 
